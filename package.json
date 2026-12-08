@@ -1,0 +1,11 @@
+{
+  "name": "taskflow",
+  "private": true,
+  "scripts": {
+    "install:all": "npm.cmd --prefix server install && npm.cmd --prefix client install",
+    "dev:server": "npm.cmd --prefix server run dev",
+    "dev:client": "npm.cmd --prefix client run dev",
+    "build": "npm.cmd --prefix client run build",
+    "test:e2e": "node scripts/smoke-test.mjs"
+  }
+}
